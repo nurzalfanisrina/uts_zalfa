@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="uts_style.css">
+    <link rel="icon" href="resources_uts/Pandaku.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <title>Registration | Zalfas Liebling</title>
+</head>
+<body>
+    <nav>
+        <div class="brand">
+            <a href="">Zalfas Liebling</a>
+        </div>
+        <ul class="menu">
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="uts_about.html">About</a>
+                <ul class="dropdown">
+                    <li><a href="uts_about.html#profile">Profile</a></li>
+                    <li><a href="uts_about.html#history">History</a></li>
+                    <li><a href="uts_about.html#vision">Vision</a></li>
+                    <li><a href="uts_about.html#mission">Mission</a></li>
+                    <li><a href="uts_about.html#goals">Goals</a></li>
+                    <li><a href="uts_about.html#structure">Structure</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="uts_gallery.html">Gallery</a>
+                <ul class="dropdown">
+                    <li><a href="uts_gallery.html#behind">Behind The Scenes</a></li>
+                    <li><a href="uts_gallery.html#merch">Official Merchandise</a></li>
+                    <li><a href="uts_gallery.html#rental">Rental Props Corner</a></li>
+                    <li><a href="uts_gallery.html#meeting">Fan Meeting Day Highlights</a></li>
+                </ul>
+            </li>
+
+
+            <li>
+                <a href="uts_registration.html">Registration</a>
+            </li>
+
+            <li>
+                <a href="uts_contact.html">Contact Us</a>
+                <ul class="dropdown">
+                    <li><a href="uts_contact.html#info">Contact Information</a></li>
+                    <li><a href="uts_contact.html#form">Form Contact</a></li>
+                    <li><a href="uts_contact.html#guide">Guide</a></li>
+                    <li><a href="uts_contact.html#faq">FAQ</a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </nav>
+
+    <div class="container">
+        <main class="main-body">
+            <h2>Welcome to the Official Zalfas Liebling Community!</h2>
+            <p>Register your interest below to receive announcements about ticket sales for the <strong>Love in The Clouds’ Asia Fan Meeting Tour</strong> and updates on the <strong>Chinese Drama Festival 2025</strong>.</p>
+                <form class="registration-form" id="regForm">
+                    <div class="form-group">
+                        <label for="fullname">Full Name *</label>
+                        <input type="text" id="fullname" name="fullname" required placeholder="Your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Active Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="you@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">City / Country *</label>
+                        <input type="text" id="city" name="city" required placeholder="Your city and country">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+62 8123456789">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event">Big Event Selection *</label>
+                        <select id="event" name="event" required>
+                            <option value="">-- Select Event --</option>
+                            <option value="fanmeeting">Love in The Clouds’ Asia Fan Meeting Tour</option>
+                            <option value="festival">Chinese Drama Festival 2025</option>
+                        </select>
+                    </div>
+
+                    <!-- Price / Options -->
+                    <div class="price-info" id="fanmeeting-options">
+                        <p><strong>Price:</strong> $160</p>
+                        <label>Favorite Cast (up to 15):</label>
+                        <input type="text" placeholder="Enter cast names separated by comma">
+                        <label>City Fan Meeting (up to 5):</label>
+                        <input type="text" placeholder="Enter cities separated by comma">
+                    </div>
+
+                    <div class="price-info" id="festival-options">
+                        <p><strong>Price:</strong> $100</p>
+                        <label>Role:</label>
+                        <select>
+                            <option value="">-- Select Role --</option>
+                            <option value="fan">Fan</option>
+                            <option value="press">Press</option>
+                        </select>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="agree" required>
+                        <label for="agree">I agree to the Terms & Conditions *</label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Registration</button>
+
+                    <div class="thankyou-message" id="thankyou">
+                        Thank you for registering! You have been noted in the Cloud Book. Payment will not be processed here. You will receive an exclusive pre-sale link via our official Ticketing Partner platform when sales open.
+                    </div>
+
+                </form>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-box">
+                <h2>Time in Jakarta</h2>
+                <div id="clock">00:00:00</div>
+                <hr>
+                <div class="ost-section">
+                    <p><strong>OST Love In the Clouds <br> (爱入青云)</strong></p>
+                    <p>Huang Xiaoyun (黄霄雲)</p>
+                    <audio controls autoplay>
+                        <source src="resources_uts/C - LITC - Love In the Clouds (爱入青云) - Huang Xiaoyun  (黄霄雲).mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <hr>
+                <div class="video-section">
+                    <h2>Official Trailer</h2>
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/tn0iXNpe3Zc?si=ubXWDTZsmJxJ-IHB"
+                            title="YouTube video player"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+    <footer>
+        <div style="text-align: center;">
+            <img src="resources_uts/Pandaku.jpg" alt="Penulis"
+            style="width:100px; border-radius:100px;">
+        </div>
+        <p style="text-align: center;"><b>Design by</b></p>
+        <p style="text-align: center;">Nur Zalfa Nisrina <sup>^^</sup></p>
+        <p style="color: grey; text-align: center;">
+            A girl from the Library Science program 
+            <br>
+            at UIN Syarif Hidayatullah Jakarta, 
+            <br>
+            as well as a viewer and fan of Love in The Clouds.
+        </p>
+        <p style="text-align: center; color: var(--text1); font-size: 0.8rem; padding-top: 10px;">
+            &copy; 2025 Zalfas Liebling. All Rights Reserved.
+        </p>
+    </footer>
+<script src="uts_javascript.js"></script>
+</body>
+</html>
